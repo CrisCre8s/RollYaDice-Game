@@ -26,7 +26,7 @@ body {
 main {
   position: relative;
   width: 100rem;
-  height: 60rem;
+  height: 62rem;
   background-color: rgba(255, 255, 255, 0.35);
   backdrop-filter: blur(200px);
   filter: blur();
@@ -37,8 +37,8 @@ main {
 }
 
 .player {
-  flex: 50%;
-  padding: 9rem;
+  flex: 25%;
+  padding: 10rem;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -53,14 +53,33 @@ main {
   letter-spacing: 1px;
   word-spacing: 2px;
   font-weight: 300;
-  margin-bottom: 1rem;
 }
 
 .score {
   font-size: 8rem;
   font-weight: 300;
   color: #c7365f;
-  margin-bottom: auto;
+  margin: 2rem 0;
+}
+
+.highscore {
+  display: flex;
+  align-items: center;
+  font-size: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  font-weight: 300;
+  margin-top: 4rem;
+  padding: 1rem;
+  opacity: 0.8;
+  transition: all 0.75s;
+}
+
+.highscoreWin {
+  background-color: red;
+  border-radius: 9px;
+  transition: all 0.75s;
 }
 
 .player--active {
@@ -86,6 +105,7 @@ main {
   padding: 2rem;
   text-align: center;
   transition: all 0.75s;
+  margin: 2rem 0;
 }
 
 .current-label {
@@ -130,13 +150,24 @@ main {
 }
 
 .btn--new {
-  top: 4rem;
+  top: 39.3rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s;
+}
+
+.btn--new.visible {
+  opacity: 1;
+  visibility: visible;
 }
 .btn--roll {
-  top: 39.3rem;
+  top: 46.1rem;
 }
 .btn--hold {
-  top: 46.1rem;
+  top: 52.9rem;
+}
+.btn--restart {
+  top: 4rem;
 }
 
 .btn:active {
