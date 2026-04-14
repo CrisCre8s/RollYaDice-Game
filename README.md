@@ -6,7 +6,7 @@
 
 ## 📖 Overview
 
-Pig Game is a two-player dice game where players take turns rolling a dice to accumulate points. The first player to reach the target score wins the round. The game features a win tracker, custom player names, and unlimited rounds.
+RollYaDice-Game is a two-player dice game where players take turns rolling a dice to accumulate points. The first player to reach the target score wins the round. The game features a win tracker, custom player names, and unlimited rounds.
 
 ---
 
@@ -43,7 +43,7 @@ Each player's total wins across rounds are tracked and displayed. The winner's h
 ## 🗂️ File Structure
 
 ```
-pig-game/
+RollYaDice-game/
 ├── index.html        # Game layout & HTML structure
 ├── style.css         # Styling, transitions & animations
 ├── script.js         # Game logic & DOM manipulation
