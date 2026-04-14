@@ -1,4 +1,4 @@
-# 🐷 Pig Game
+# 🐷 RollYaDice-Game
 
 > A two-player browser-based dice game built with vanilla JavaScript — no frameworks, no dependencies.
 
